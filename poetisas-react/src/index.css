@@ -1,0 +1,23 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:       #1a1a2e;
+  --ink-soft:  #4a4a6a;
+  --paper:     #f7f5f0;
+  --paper-alt: #edeae3;
+  --rose:      #c9606a;
+  --rose-soft: #f5e6e8;
+  --sage:      #6a8f7a;
+  --sage-soft: #e6f0ea;
+  --gold:      #b8860b;
+  --border:    #d8d4cc;
+  --white:     #ffffff;
+  --radius:    10px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+}
